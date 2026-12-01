@@ -42,3 +42,8 @@ data/raw_unblurred/
 Thumbs.db
 .vscode/
 .idea/
+
+# Backend local data (SQLite, secret key, device token)
+backend/data/
+*.tsbuildinfo
+frontend/next-env.d.ts

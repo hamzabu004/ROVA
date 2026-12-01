@@ -1,0 +1,12 @@
+{
+  "corridor_id": "corridor_a",
+  "corridor_name": "Corridor A (pilot stretch)",
+  "corridor_length_m": 14.0,
+  "corridor_width_m": 2.0,
+  "home": { "id": "home", "label": "Home", "position_m": 0.0 },
+  "rooms": [
+    { "id": "lab_1", "plate": "Lab 1", "position_m": 4.0, "door_side": "left" },
+    { "id": "lab_2", "plate": "Lab 2", "position_m": 8.0, "door_side": "right" },
+    { "id": "lab_3", "plate": "Lab 3", "position_m": 12.0, "door_side": "left" }
+  ]
+}
